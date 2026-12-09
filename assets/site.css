@@ -83,18 +83,16 @@ a:focus-visible {
   transform: none;
 }
 
-.site-header {
-  border-block-start: 4px solid var(--accent);
-  border-block-end: 1px solid var(--line);
-  background: var(--surface);
-}
-
 .quick-links {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.3rem clamp(0.8rem, 2vw, 1.35rem);
-  padding-block: 0.75rem;
+  margin-block-end: 1.1rem;
+  padding: 0.65rem 1rem;
+  border-block-start: 3px solid var(--accent);
+  border-block-end: 1px solid var(--line);
+  background: var(--surface);
 }
 
 .quick-links a {

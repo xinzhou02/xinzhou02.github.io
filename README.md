@@ -1,10 +1,6 @@
 # Xin Zhou’s academic website
 
-The site is published from the root of the `main` branch at [xinzhou02.github.io](https://xinzhou02.github.io/).
-
-- Edit `index.html` for the profile, research, honors, talks, and conferences.
-- Edit `teaching/index.html` for lecture notes.
-- Edit `assets/site.css` for the shared design.
+GitHub Pages publishes the site from the root of the `main` branch. All content is in `index.html`, with styles in `assets/site.css`. [Xin Zhou’s website](https://xinzhou02.github.io/)
 
 To preview changes locally, run `python3 -m http.server 8000` from the repository root and open [localhost:8000](http://localhost:8000/).
 
